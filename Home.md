@@ -1,3 +1,9 @@
 Welcome to the conflictculturesportVR wiki!
 
 ![conflict and sport](https://github.com/dotsandspaces/conflictculturesportVR/blob/master/Grand%20Challenges.gif)
+
+> The following wiki should serve as an exemplar for creating your project package. 
+
+> You can fork this repository and add files and images that evidence your research and development. 
+
+
