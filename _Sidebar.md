@@ -8,7 +8,7 @@ ____________________
 ***
 ### *Research*
 ### [Primary Research](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Research)
-### [Immersive Experiences]
+### [Immersive Experiences](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Immersive-Experiences)
 #### [Topic Prompts](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Topic-Prompts)
 
 ***
