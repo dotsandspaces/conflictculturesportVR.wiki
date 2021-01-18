@@ -2,10 +2,12 @@
 
 ![conflict and sport](https://github.com/dotsandspaces/conflictculturesportVR/blob/master/Grand%20Challenges.gif)
 
-> The following wiki should serve as an exemplar for creating your project package. 
+The following wiki should serve as an exemplar for creating your project package. 
 
-> You can fork this repository and add files and images that evidence your research and development. 
+You can fork this repository and add files and images that evidence your research and development. 
 
-For this example page, our project is called #"Taking a knee"
+For this example page, our project is called:
+
+### Taking a knee
 
 
