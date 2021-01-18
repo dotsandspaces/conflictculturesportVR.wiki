@@ -7,4 +7,6 @@
 
 > You can fork this repository and add files and images that evidence your research and development. 
 
+For this example page, our project is called #"Taking a knee"
+
 
