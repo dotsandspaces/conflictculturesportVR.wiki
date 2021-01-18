@@ -2,7 +2,7 @@ The inspiration for this project follows a turbulent summer of civil unrest amid
 
 In 2016 as the national anthem played, during the first game of the new season, San Francisco 49ers quarterback Colin Kaepernick dropped to one knee. This simple act would become a symbol of protest across the world, it would reopen the heated debate around sport, politics, and justice. 
 
-!conflictculturesportVR/Toobin-Kaepernick-Landmark-Supreme-Court-Case-1200.jpg
+! conflictculturesportVR/Toobin-Kaepernick-Landmark-Supreme-Court-Case-1200.jpg
 
 http://www.newyorker.com/wp-content/uploads/2016/09/Toobin-Kaepernick-Landmark-Supreme-Court-Case-1200.jpg
 
