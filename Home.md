@@ -1,4 +1,4 @@
-# Welcome to the conflictculturesportVR wiki! 
+##  Welcome to the conflict, culture, sport, and VR wiki! 
 
 ![conflict and sport](https://github.com/dotsandspaces/conflictculturesportVR/blob/master/Grand%20Challenges.gif)
 
