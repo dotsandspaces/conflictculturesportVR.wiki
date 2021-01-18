@@ -1,15 +1,15 @@
-### [Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
+#### [Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
 ____________________
 ### *Project Development*
-### [Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
-### [Padlet timeline of project](https://padlet.com/scaspar/m171hf8ya7xvunc1)
+#### [Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
+#### [Padlet timeline of project](https://padlet.com/scaspar/m171hf8ya7xvunc1)
 
 
 ***
 ### *Research*
-### [Primary Research](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Research)
-### [Topic Prompts](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Topic-Prompts)
-### [Immersive Experiences](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Immersive-Experiences)
+#### [Primary Research](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Research)
+#### [Topic Prompts](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Topic-Prompts)
+#### [Immersive Experiences](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Immersive-Experiences)
 
 
 ***
