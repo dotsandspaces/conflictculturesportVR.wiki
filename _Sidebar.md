@@ -1,8 +1,10 @@
 #### [Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
 ____________________
 ### Project Development
+#### Design Questions
 #### [Taking a knee](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-a-knee)
 #### [Ideation](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Ideation-and-Concept)
+#### [Script]
 #### [Padlet timeline of project](https://padlet.com/scaspar/m171hf8ya7xvunc1)
 
 
@@ -14,11 +16,13 @@ ____________________
 
 
 ***
-### Prototype
+### Prototype and Design
+#### Design Assets
 #### Audience Testing
+#### Feedback
 
 ***
-### Product Handover
+### Product Handover Notes
 
 ***
 ### Project Diary
