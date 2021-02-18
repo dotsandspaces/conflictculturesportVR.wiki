@@ -6,10 +6,6 @@ ____________________
 
 ***
 ### Perspective Taking
-#### [Primary Research](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Research)
-#### [Topic Prompts](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Topic-Prompts)
-#### [Immersive Experiences](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Immersive-Experiences)
-
 
 ***
 ### Storytelling
