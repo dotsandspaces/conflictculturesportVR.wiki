@@ -1,8 +1,7 @@
 #### [Introduction](https://github.com/dotsandspaces/conflictculturesportVR/wiki)
 ____________________
 ### Sport and Culture
-
-#### [Taking a knee](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-a-knee)
+#### [Project Example - Taking a knee](https://github.com/dotsandspaces/conflictculturesportVR/wiki/Taking-a-knee)
 
 
 ***
