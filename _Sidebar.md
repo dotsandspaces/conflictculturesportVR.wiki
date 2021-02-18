@@ -17,9 +17,12 @@ ____________________
 
 
 ### Collaboration
+#### Project Diary
+#### Meeting Notes
+#### Group Charter
 
 ***
 ### Product Handover Notes
 
 ***
-### Project Diary
+
